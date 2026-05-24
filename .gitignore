@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+*.log
+expo-web-output.txt
+expo-output.txt
+scripts/check-user.js
+scripts/debug-db.js
+scripts/disable-email-confirm.js
+scripts/fix-action-type.js
+scripts/run-schema.js
+scripts/setup-storage.js
